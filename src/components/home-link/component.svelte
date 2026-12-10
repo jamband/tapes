@@ -6,9 +6,9 @@
 </script>
 
 <div class="container {className}">
-  <a href={resolve("/")} class="link"
-    ><span class="linkSymbol">←</span> Back to Home</a
-  >
+  <a href={resolve("/")} class="link">
+    <span class="linkSymbol">←</span> Back to Home
+  </a>
 </div>
 
 <style>

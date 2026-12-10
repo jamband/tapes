@@ -57,10 +57,10 @@
   </div>
   <SectionDivider />
   <div class="backToTape">
-    <a href={resolve(`/[year]`, { year: params.year })} class="backToTapeLink"
-      ><span class="backToTapeLinkSymbol">←</span>
-      Monthly Favorite Tracks of {params.year}</a
-    >
+    <a href={resolve(`/[year]`, { year: params.year })} class="backToTapeLink">
+      <span class="backToTapeLinkSymbol">←</span>
+      Monthly Favorite Tracks of {params.year}
+    </a>
   </div>
 </div>
 

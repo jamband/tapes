@@ -19,8 +19,9 @@
           class="link"
           target="_blank"
           rel="noreferrer"
-          >PlusArchive<IconUpRightFromSquare class="linkIcon" /></a
-        >.
+        >
+          PlusArchive<IconUpRightFromSquare class="linkIcon" />
+        </a>.
       </p>
       <p class="description">
         This website is an open source project. See following for details.
@@ -29,8 +30,9 @@
           class="link"
           target="_blank"
           rel="noreferrer"
-          >GitHub: {APP_NAME}<IconUpRightFromSquare class="linkIcon" /></a
         >
+          GitHub: {APP_NAME}<IconUpRightFromSquare class="linkIcon" />
+        </a>
       </p>
     </div>
   </div>

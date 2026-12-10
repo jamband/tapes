@@ -14,11 +14,13 @@
       month: params[2],
       tape: params[3],
       track: params[4],
-    })}>{track.value.title}</a
+    })}
   >
-  <button class="close" onclick={track.clear} aria-label="close"
-    ><IconXMark class="closeIcon" /></button
-  >
+    {track.value.title}
+  </a>
+  <button class="close" onclick={track.clear} aria-label="close">
+    <IconXMark class="closeIcon" />
+  </button>
 </div>
 
 <style>

@@ -17,9 +17,9 @@
     <p>{message}</p>
   </div>
   <SectionDivider />
-  <a class="link" href={resolve("/")}
-    >Go Digging <span class="linkSymbol">→</span></a
-  >
+  <a class="link" href={resolve("/")}>
+    Go Digging <span class="linkSymbol">→</span>
+  </a>
 </div>
 
 <style>

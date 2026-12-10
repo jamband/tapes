@@ -27,8 +27,10 @@
                 year: tape.path.split("/")[1],
                 month: tape.path.split("/")[2],
                 tape: tape.path.split("/")[3],
-              })}>{tape.title}<span class="titleSymbol">→</span></a
+              })}
             >
+              {tape.title}<span class="titleSymbol">→</span>
+            </a>
           </div>
           <div class="date">{tape.date}</div>
         {/if}

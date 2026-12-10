@@ -12,8 +12,10 @@
       year: params[1],
       month: params[2],
       tape: params[3],
-    })}><span class="linkSymbol">←</span>{track.value.tapeTitle}</a
+    })}
   >
+    <span class="linkSymbol">←</span>{track.value.tapeTitle}
+  </a>
 </div>
 
 <style>

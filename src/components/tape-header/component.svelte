@@ -13,8 +13,10 @@
       href="https://plusarchive.com"
       class="link"
       target="_blank"
-      rel="noreferrer">PlusArchive<IconUpRightFromSquare class="linkIcon" /></a
+      rel="noreferrer"
     >
+      PlusArchive<IconUpRightFromSquare class="linkIcon" />
+    </a>
   </div>
 </header>
 

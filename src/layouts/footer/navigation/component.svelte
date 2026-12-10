@@ -10,8 +10,10 @@
       class="link"
       href="https://github.com/jamband/tapes"
       target="_blank"
-      rel="noreferrer">GitHub</a
+      rel="noreferrer"
     >
+      GitHub
+    </a>
   </div>
 </nav>
 

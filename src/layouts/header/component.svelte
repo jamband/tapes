@@ -7,11 +7,11 @@
 
 <header class="container">
   <nav class="nav" aria-label="Header navigation">
-    <a href={resolve("/")} class="link"
-      ><span class="account">{name}/</span><span class="repository"
-        >{repository}</span
-      ></a
-    >
+    <a href={resolve("/")} class="link">
+      <span class="account">{name}/</span><span class="repository">
+        {repository}
+      </span>
+    </a>
   </nav>
 </header>
 

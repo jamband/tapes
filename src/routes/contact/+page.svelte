@@ -16,15 +16,19 @@
           href="https://twitter.com/livejam_db"
           class="link"
           target="_blank"
-          rel="noreferrer">X<IconUpRightFromSquare class="linkIcon" /></a
+          rel="noreferrer"
         >
+          X<IconUpRightFromSquare class="linkIcon" />
+        </a>
         or
         <a
           href="https://github.com/jamband/tapes/issues"
           class="link"
           target="_blank"
-          rel="noreferrer">GitHub<IconUpRightFromSquare class="linkIcon" /></a
+          rel="noreferrer"
         >
+          GitHub<IconUpRightFromSquare class="linkIcon" />
+        </a>
         Issues. Thank you.
       </p>
     </div>

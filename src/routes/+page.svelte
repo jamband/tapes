@@ -14,9 +14,9 @@
   <SectionDivider />
   <div class="main">
     {#each data.years as year (year)}
-      <a href={resolve("/[year]", { year })} class="link"
-        ><span class="linkSymbol">#</span>{year}</a
-      >
+      <a href={resolve("/[year]", { year })} class="link">
+        <span class="linkSymbol">#</span>{year}
+      </a>
     {/each}
   </div>
 </div>
